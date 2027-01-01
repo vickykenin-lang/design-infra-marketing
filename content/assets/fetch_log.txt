@@ -41,7 +41,8 @@
 [unsplash] UNSPLASH_ACCESS_KEY not set — skipping (add GitHub secret to enable)
 == office: 0/4 from 'modern study room interior residential'
 [unsplash] UNSPLASH_ACCESS_KEY not set — skipping (add GitHub secret to enable)
-[openverse] search failed for 'modern bathroom interior design apartment': HTTP Error 429: Too Many Requests
+[openverse] reject (no-interior-hint): 1055 California Street
+[openverse] reject duplicate: Modern bathroom, house interior
 == bathroom: 0/4 from 'modern bathroom interior design apartment'
 [cloudflare-ai] not configured — skipping AI fill for bedroom
 [cloudflare-ai] not configured — skipping AI fill for bathroom
